@@ -1,0 +1,11 @@
+[
+  {
+    "text": "DMK president M. K. Stalin wrote to Tamil Nadu Chief Minister C. Joseph Vijay requesting a special Assembly session to discuss farmers' distress in the Cauvery delta on 19 December 2026."
+  },
+  {
+    "text": "M. K. Stalin requested the Tamil Nadu government to discuss drought conditions affecting paddy cultivation across the Cauvery delta."
+  },
+  {
+    "text": "The DMK committee estimated that farmers could face revenue losses exceeding Rs 4000 crore due to crop damage."
+  }
+]
